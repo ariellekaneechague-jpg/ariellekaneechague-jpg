@@ -4,7 +4,7 @@
 
 ## 👨‍💻 About Me
 
-I am **Arielle Kane Echague**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in technology started when I pursued the **Bachelor of Science in Computer Science (BSIT)** program.
+I am **Arielle Kane Echague**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in technology started when I pursued the **Bachelor of Science in Computer Science (BSCS)** program.
 
 
 ## 🎓 Education
